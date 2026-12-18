@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.2"
+  version: "0.10.3"
 
 package:
   name: fps-login
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-login/fps_login-${{ version }}.tar.gz
-    sha256: c3454dde62f308d31f6827afe12dfe1f54ad4adb2a47ff5d7743666531ac4cbb
+    sha256: e9e8ae0665b303cbfbb2a6409608d02038bc4534337f9f1ea27e0ae5152fa67e
 
 build:
   noarch: python
@@ -26,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - fastapi-core
     - fps
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
     - jupyverse-auth >=0.2.0,<0.3.0
     - jupyverse-login >=0.1.0,<0.2.0
 
